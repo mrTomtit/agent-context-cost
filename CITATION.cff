@@ -10,7 +10,8 @@ authors:
     given-names: "Фёдор"
     email: "golubfa@bk.ru"
 repository-code: "https://github.com/mrTomtit/agent-context-cost"
-url: "[ссылка на архивную копию]"
+url: "https://doi.org/10.5281/zenodo.25107199"
+doi: "10.5281/zenodo.25107199"
 abstract: >-
   Замер стоимости контекста в работе одного человека с агентом: 77 сессий,
   4067 запросов, 655,6 млн токенов против 4,13 млрд у одной непрерывной сессии

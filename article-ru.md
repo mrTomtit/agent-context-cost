@@ -72,7 +72,7 @@ node scripts/measure.mjs
 # oneSessionWindow_1048576 4129042221  → 6.3x, экономия 84.1%
 ```
 
-Ссылки: https://github.com/mrTomtit/agent-context-cost; архивная копия с номером — [DOI].
+Ссылки: https://github.com/mrTomtit/agent-context-cost; архивная копия — https://doi.org/10.5281/zenodo.25107199.
 
 ## Кому это нужно
 
